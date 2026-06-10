@@ -6,7 +6,7 @@ The Restaurant Ordering System allows users to place food orders from a menu of 
 This program provides a convenient and efficient solution for food ordering.
 
 ## Key Features:
--> Supports order placement in three categories: burgers, fries, and drinks.  
+-> Supports orderr placement in three categories: burgers, fries, and drinks.  
 -> Ability to process multiple orders of various items, with real-time tracking of prices.  
 -> User-friendly navigation for ease of use.  
 -> Maintains order history even after exiting the menu.  
